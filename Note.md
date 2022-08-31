@@ -9,3 +9,7 @@
 3. 建表 `h(B)`：预先计算 $b$ 与各个 *prototype* 的内积，存储在 `C` 个 LUT 中，每个 LUT 长度为 `K`
    - 每个 `b` 都要 `C` 个长度为 `K` 的 LUT
 4. 聚集：在每个子空间里算出 $b$ 与 $a$ 相近的 *prototype* 的乘积，然后相加
+
+`ncentroid` 应该就是 `K`
+
+`ncodebook` 应该就是子空间数 `C`
